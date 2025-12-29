@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-slide-up: slideUp 0.3s ease-out;
+  @keyframes slideUp {
+    0% {
+      transform: translateY(100%);
+    }
+    100% {
+      transform: translateY(0);
+    }
+  }
+}
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+body {
+  margin: 0;
+  background-color: #121212;
+  color: #ffffff;
+  min-height: 100vh;
+}
