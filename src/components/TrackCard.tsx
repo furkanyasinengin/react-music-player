@@ -20,7 +20,7 @@ const TrackCard = ({
   return (
     <div
       onClick={() => onPlayPause(track)}
-      className={`flex items-center gap-4 p-4 rounded-lg transition-all cursor-pointer group 
+      className={`flex items-center gap-3 md:gap-4 p-3 md:p-4 rounded-lg transition-all cursor-pointer group 
         ${
           isCurrentTrack
             ? "bg-[#282828] border border-green-500/30 shadow-lg shadow-green-900/10"
@@ -30,23 +30,23 @@ const TrackCard = ({
       <img
         src={track.artworkUrl100}
         alt={track.trackName}
-        className={`w-16 h-16 rounded-full shadow-lg transition-all duration-700 
+        className={`w-12 h-12 md:w-16 md:h-16 shadow-lg transition-all object-cover
           ${
             isCurrentTrack && isPlaying
               ? "animate-[spin_5s_linear_infinite] rounded-full"
-              : "group-hover:scale-105"
+              : "rounded-md group-hover:scale-105"
           }`}
       />
 
       <div className="flex flex-col overflow-hidden flex-1">
         <span
-          className={`font-semibold truncate transition-colors ${
+          className={`font-semibold truncate transition-colors text-sm md:text-base ${
             isCurrentTrack ? "text-green-400" : "text-gray-100"
           }`}
         >
           {track.trackName}
         </span>
-        <span className="text-sm text-gray-400 truncate">
+        <span className="text-xs md:text-sm text-gray-400 truncate">
           {track.artistName}
         </span>
       </div>

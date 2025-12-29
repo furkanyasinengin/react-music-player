@@ -102,13 +102,13 @@ function App() {
   };
 
   return (
-    <div className="h-screen bg-[#121212] text-white overflow-hidden flex flex-col">
+    <div className="h-screen bg-[#121212] text-white overflow-hidden flex flex-col relative">
       <SearchBar
         searchTerm={searchTerm}
         setSearchTerm={setSearchTerm}
         isLoading={isLoading}
       />
-      <div className="h-5/8 overflow-y-auto p-4 scrollbar-thin scrollbar-thumb-gray-700 scrollbar-track-transparent">
+      <div className="flex-1 overflow-y-auto p-4 pb-36 md:pb-32 scrollbar-thin scrollbar-thumb-gray-700 scrollbar-track-transparent">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 max-w-6xl mx-auto">
           {tracks.map((track) => (
             <TrackCard
